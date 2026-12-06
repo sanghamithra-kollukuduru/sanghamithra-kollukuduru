@@ -6,7 +6,7 @@ My work is on machine learning models that people can read and check. For my dis
 
 **Projects**
 
-- [Brain tumour segmentation with U-Net](https://github.com/Mithra1020/brain-tumour-segmentation-unet): brain MRI segmentation in PyTorch, evaluated with 5-fold cross-validation split by patient (mean Dice 0.809).
+- [Brain tumour segmentation with U-Net](https://github.com/sanghamithra-kollukuduru/brain-tumour-segmentation-unet): brain MRI segmentation in PyTorch, evaluated with 5-fold cross-validation split by patient (mean Dice 0.809).
 
 **Tools I use:** Python, PyTorch, scikit-learn, NumPy, pandas, AWS
 
